@@ -6,7 +6,7 @@
 /*   By: ael-biya <ael-biya@student.1337.ma>       #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/02 19:15:55 by ael-biya         #+#    #+#              */
-/*   Updated: 2026/12/02 20:10:19 by ael-biya        ###   ########.fr        */
+/*   Updated: 2026/12/05 03:19:47 by ael-biya        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ static char	*ft_read(int fd, char *saved)
 	ssize_t	n;
 
 	n = 1;
-	buf = malloc(BUFFER_SIZE + 1);
+	buf = malloc((size_t) BUFFER_SIZE + 1);
 	if (!buf)
 		n = -1;
 	while (n > 0 && !ft_strchr(saved, '\n'))
